@@ -1,0 +1,6 @@
+{
+  "name": "NoorRay",
+  "description": "اپلیکیشن حرفه‌ای مدیریت و اتصال VPN با پشتیبانی از پروتکل‌های V2Ray و Xray، زبان فارسی RTL و رمزنگاری محلی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
